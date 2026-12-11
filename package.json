@@ -94,5 +94,5 @@
     "typescript-eslint": "8.75.0",
     "vitest": "5.1.2"
   },
-  "packageManager": "pnpm@12.27.0"
+  "packageManager": "pnpm@12.28.0"
 }
