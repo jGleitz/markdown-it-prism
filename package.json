@@ -81,7 +81,7 @@
     "@eslint/json": "2.1.2",
     "@stylistic/eslint-plugin": "5.10.0",
     "@types/node": "26.6.12",
-    "@typescript/native": "npm:typescript@7.0.2",
+    "@typescript/native": "npm:typescript@7.1.2",
     "eslint": "10.17.0",
     "eslint-plugin-yml": "3.10.1",
     "markdown-it": "15.1.0",
