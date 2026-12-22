@@ -56,7 +56,7 @@
   },
   "devDependencies": {
     "@babel/cli": "8.1.8",
-    "@babel/core": "8.1.8",
+    "@babel/core": "8.1.9",
     "@babel/preset-env": "8.1.5",
     "@babel/preset-typescript": "8.1.8",
     "@babel/register": "8.1.8",
