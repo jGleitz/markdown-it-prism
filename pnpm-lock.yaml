@@ -238,11 +238,11 @@ importers:
         specifier: 30.4.2
         version: 30.4.2(@types/node@24.19.5)(supports-color@8.1.1)
       markdown-it:
-        specifier: 14.3.4
-        version: 14.3.4
+        specifier: 14.4.0
+        version: 14.4.0
       markdown-it-attrs:
         specifier: 5.0.1
-        version: 5.0.1(markdown-it@14.3.4)
+        version: 5.0.1(markdown-it@14.4.0)
       npm-run-all2:
         specifier: 9.1.0
         version: 9.1.0
@@ -2724,8 +2724,8 @@ packages:
     peerDependencies:
       markdown-it: '>= 9.0.0'
 
-  markdown-it@14.3.4:
-    resolution: {integrity: sha512-vUEFS8bf/dNIJm63whqq0fMbyOBtNkzyaph7AGs3TD5Mv7NHxWNw6FnG7lpHozWUVlG4gHKnZSI9ldUPDaDPHw==}
+  markdown-it@14.4.0:
+    resolution: {integrity: sha512-OXJxMvzdiUryreoW6HTXFQ2olQTn9lVt5QiPsBOa6OC/VTzvD6DWZDOHliyLBcWodVFLLt1b59mfkSkJaPD/nQ==}
     hasBin: true
 
   marked-terminal@7.3.0:
@@ -6642,11 +6642,11 @@ snapshots:
     dependencies:
       tmpl: 1.0.5
 
-  markdown-it-attrs@5.0.1(markdown-it@14.3.4):
+  markdown-it-attrs@5.0.1(markdown-it@14.4.0):
     dependencies:
-      markdown-it: 14.3.4
+      markdown-it: 14.4.0
 
-  markdown-it@14.3.4:
+  markdown-it@14.4.0:
     dependencies:
       argparse: 2.0.1
       entities: 4.5.0
