@@ -238,11 +238,11 @@ importers:
         specifier: 30.4.2
         version: 30.4.2(@types/node@24.19.5)(supports-color@8.1.1)
       markdown-it:
-        specifier: 14.4.1
-        version: 14.4.1
+        specifier: 14.5.0
+        version: 14.5.0
       markdown-it-attrs:
         specifier: 5.0.1
-        version: 5.0.1(markdown-it@14.4.1)
+        version: 5.0.1(markdown-it@14.5.0)
       npm-run-all2:
         specifier: 9.1.0
         version: 9.1.0
@@ -2668,8 +2668,8 @@ packages:
   lines-and-columns@1.2.4:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
 
-  linkify-it@5.0.4:
-    resolution: {integrity: sha512-LQa75vMl41qm+x6IfNJ36KR9eQwd+aKPJXe7CD1o2OWJvcWdSgN82g6uIO9JA4Z0z6jn5OLe70tcWUP/5OaLlg==}
+  linkify-it@5.0.5:
+    resolution: {integrity: sha512-cZMwSM3dmTyx4LasHii3h0FVzDpdTNPnFSGMzYzi9NQYyl3uIUUb/WbqlJsRqILv7YYX7YrgwzxcRY/VIXTCkQ==}
 
   load-json-file@4.0.0:
     resolution: {integrity: sha512-Kx8hMakjX03tiGTLAIdJ+lL0htKnXjEZN6hk/tozf/WOuYGdZBJrZ+rCJRbVCugsjB3jMLn9746NsQIf5VjBMw==}
@@ -2732,8 +2732,8 @@ packages:
     peerDependencies:
       markdown-it: '>= 9.0.0'
 
-  markdown-it@14.4.1:
-    resolution: {integrity: sha512-KFqjOFGluW/tQMBPHE5zlbnroHGUZ0Rfy/tClt+V6o9/j/vxGfFs3pSaNb7RlLeinYRtSeFYBqjSN43G7fsclQ==}
+  markdown-it@14.5.0:
+    resolution: {integrity: sha512-DaTE4V8FklYoFnYiMocYyV5RDAGU+SRrInH481PvKFCZD7txEFQAsLBBevPlF4ImeegKTdWoQnThKHOcm8xYVw==}
     hasBin: true
 
   marked-terminal@7.3.0:
@@ -6590,7 +6590,7 @@ snapshots:
 
   lines-and-columns@1.2.4: {}
 
-  linkify-it@5.0.4:
+  linkify-it@5.0.5:
     dependencies:
       uc.micro: 2.1.0
 
@@ -6648,15 +6648,15 @@ snapshots:
     dependencies:
       tmpl: 1.0.5
 
-  markdown-it-attrs@5.0.1(markdown-it@14.4.1):
+  markdown-it-attrs@5.0.1(markdown-it@14.5.0):
     dependencies:
-      markdown-it: 14.4.1
+      markdown-it: 14.5.0
 
-  markdown-it@14.4.1:
+  markdown-it@14.5.0:
     dependencies:
       argparse: 2.0.1
       entities: 4.5.0
-      linkify-it: 5.0.4
+      linkify-it: 5.0.5
       mdurl: 2.0.0
       punycode.js: 2.3.1
       uc.micro: 2.1.0
